@@ -1,0 +1,18 @@
+REFLECTION DRAFT
+
+Jackline Fashion and Design stands out because it offers unique, attractive and affordable fashion products that reflect customer's personal tastes
+and cultural identity. The business values creativity, quality and customer sastification, unlike other businesses that offer general fashion products
+Jackline focuses on giving customers an opportunity to express themselves through different clothing styles, forexample beautiful Bitengi design.
+My website advertises thes strengths through attactive pictures, appealing colours,product descriptions and well organised gallery cards.
+
+The most creative part of my website is gallery section, where different fashion products are displayed in attractive cards with hover anmitations.
+The idea came from desire to create an online shopping experience that allows customers to explore different fashion designs.I was inspired by modern
+fashion websites that use attractive images and simple layouts to capture visitors' attention.
+
+The hardest part was postioning images correctly, arranging the product cards and making them attractive, sometimes images appeared too large and did not
+fit properly.
+I solved these challenges by adjusting CSS properties such as width, height, margin, padding and object-fit, I also used online learning materials and
+practical testing to improve my website.
+
+If my client requested additional features, I would introduce an online ordering system, customer reviews, a whatsapp ordering button, payment options
+and a search feature. These improvements would make shopping more customers and help Jackline Fashion and Design grow beyond its local market.   
